@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1301" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1386" class="">
     <defs>
         <style/>
     </defs>
@@ -11,25 +11,25 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    22 Languages
+                    23 Languages
                 </h2>
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 78.1mb of code in 31867 edited files across 5394 commits</small>
+                <small>estimation from 78.4mb of code in 32061 edited files across 5448 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="121.45671463649884" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="121.45671463649884" y="0" width="93.29224736586764" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="214.74896200236648" y="0" width="82.9093065105522" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="297.6582685129187" y="0" width="54.56162960104747" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="352.21989811396617" y="0" width="41.55783294185729" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="393.7777310558235" y="0" width="34.43445809688026" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="428.21218915270373" y="0" width="16.064997949348843" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="444.2771871020526" y="0" width="15.722812897947453" height="8" fill="#162221"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="122.52351452958193" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="122.52351452958193" y="0" width="92.90654097049018" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="215.43005550007211" y="0" width="82.56614576571712" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="297.99620126578924" y="0" width="54.66979755264858" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="352.6659988184378" y="0" width="41.385825509805684" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="394.05182432824347" y="0" width="34.2919342381502" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="428.34375856639366" y="0" width="15.998505092345255" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="444.34226365873894" y="0" width="15.657736341261074" height="8" fill="#162221"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,8 +41,8 @@
                                 Go
                             </div>
                             <small>
-                                <div>8.74 MB</div>
-                                <div>26.4%</div>
+                                <div>8.85 MB</div>
+                                <div>26.64%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@
                             </div>
                             <small>
                                 <div>5.96 MB</div>
-                                <div>18.02%</div>
+                                <div>17.95%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -66,7 +66,7 @@
                             </div>
                             <small>
                                 <div>2.99 MB</div>
-                                <div>9.03%</div>
+                                <div>9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -78,7 +78,7 @@
                             </div>
                             <small>
                                 <div>1.16 MB</div>
-                                <div>3.49%</div>
+                                <div>3.48%</div>
                             </small>
                         </div>
                     </section>
@@ -92,7 +92,7 @@
                             </div>
                             <small>
                                 <div>6.71 MB</div>
-                                <div>20.28%</div>
+                                <div>20.2%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -103,8 +103,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>3.92 MB</div>
-                                <div>11.86%</div>
+                                <div>3.95 MB</div>
+                                <div>11.88%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -116,7 +116,7 @@
                             </div>
                             <small>
                                 <div>2.48 MB</div>
-                                <div>7.49%</div>
+                                <div>7.45%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -128,7 +128,7 @@
                             </div>
                             <small>
                                 <div>1.13 MB</div>
-                                <div>3.42%</div>
+                                <div>3.4%</div>
                             </small>
                         </div>
                     </section>
@@ -155,7 +155,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
                             </svg>
-                            Current streak 5 days
+                            Current streak 6 days
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -179,7 +179,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~23.24
+                            Average per day at ~23.53
                         </div>
                     </section>
                 </div>
@@ -2144,6 +2144,11 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.8904109589041096 0,2.8904109589041096 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.8904109589041096 1.7,3.8904109589041096 z"/>
                             </g>
+                            <g transform="translate(-6.8, 6.438356164383562)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.561643835616438 0,4.561643835616438 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.561643835616438 1.7,5.561643835616438 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2157,8 +2162,11 @@
                 </h2>
                 <div class="row">
                     <section>
-                        <svg class="calendar" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0,0 795,1170">
+                        <svg class="calendar" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0,0 795,1300">
                             <g transform="translate(0, 14)">
+                                <text x="0" y="0">2027</text>
+                            </g>
+                            <g transform="translate(0, 144)">
                                 <text x="0" y="0">2026</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="64" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -2631,7 +2639,7 @@
                                     <rect class="day" x="0" y="49" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 144)">
+                            <g transform="translate(0, 274)">
                                 <text x="0" y="0">2025</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="49" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -3104,7 +3112,7 @@
                                     <rect class="day" x="0" y="34" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 274)">
+                            <g transform="translate(0, 404)">
                                 <text x="0" y="0">2024</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -3578,7 +3586,7 @@
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 404)">
+                            <g transform="translate(0, 534)">
                                 <text x="0" y="0">2023</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="4" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -4049,7 +4057,7 @@
                                     <rect class="day" x="0" y="94" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 534)">
+                            <g transform="translate(0, 664)">
                                 <text x="0" y="0">2022</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="94" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
@@ -4522,7 +4530,7 @@
                                     <rect class="day" x="0" y="79" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 664)">
+                            <g transform="translate(0, 794)">
                                 <text x="0" y="0">2021</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="79" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -4995,7 +5003,7 @@
                                     <rect class="day" x="0" y="64" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 794)">
+                            <g transform="translate(0, 924)">
                                 <text x="0" y="0">2020</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="49" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -5469,7 +5477,7 @@
                                     <rect class="day" x="0" y="49" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 924)">
+                            <g transform="translate(0, 1054)">
                                 <text x="0" y="0">2019</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="34" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -5942,7 +5950,7 @@
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </g>
-                            <g transform="translate(0, 1054)">
+                            <g transform="translate(0, 1184)">
                                 <text x="0" y="0">2018</text>
                                 <g transform="translate(0, 0)">
                                     <rect class="day" x="0" y="19" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
